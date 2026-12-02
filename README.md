@@ -2,9 +2,6 @@
 
 A desktop farm management and drone simulation dashboard built with JavaFX using the Composite and Singleton design patterns.
 
-## Repository
-- **GitLab Link:** [https://gitlab.com/Brandyn1234/farmdashboard](https://gitlab.com/Brandyn1234/farmdashboard)
-
 ## Prerequisites
 - **Java JDK 17+** (or JDK 21+)
 - **JavaFX SDK** (matching your JDK version)
